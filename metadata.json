@@ -1,0 +1,5 @@
+{
+  "name": "DockMeet",
+  "description": "Dock to Connect: Finding Companions for Spontaneous Activities, Events & Daily Life.",
+  "requestFramePermissions": ["geolocation"]
+}
